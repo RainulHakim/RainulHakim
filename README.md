@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Rainul Hakim</h1>
 
 <p align="center">
-  CS @ Davidson College '29 · ML research and product engineering<br/>
+  CS @ Davidson College '28 · ML research and product engineering<br/>
   I build software people use, from research models to apps in production.
 </p>
 
